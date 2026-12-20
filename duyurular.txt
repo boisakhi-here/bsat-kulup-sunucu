@@ -1,0 +1,3 @@
+Linux Atölyesi: Temel Linux komutları
+Git Semineri: Git ve GitHub kullanımı
+Bilişim Kulübü: Dönem sonu buluşması
