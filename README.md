@@ -1,6 +1,6 @@
 # Bilişim Kulübü Sunucusu
 
-**Öğrenci:** Afrin Anwar Boisakhi 
+**Öğrenci:** Afrin Anwar Boisakhi
 **Port:** 8559
 
 ## Proje
