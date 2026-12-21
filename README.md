@@ -20,4 +20,4 @@ Bu proje, Bilişim Kulübü etkinlik duyurularını Nginx üzerinden yayınlamak
 ChatGPT, komutları anlamak, betiğin eksik satırlarını tamamlamak ve README taslağını hazırlamak için kullanıldı. Komut çıktıları ve kanıtlar kendi Linux ortamımda doğrulanacaktır.
 
 ## Durum
-Kanıt dosyaları yalnızca ilgili işlemler gerçekten çalıştırılıp doğrulandıktan sonra eklenecektir.
+Kanıt dosyaları oluşturulmuş ve ilgili sistem işlemleri başarıyla doğrulanmıştır. Nginx servisi, yapılandırma testi ve web sitesi erişimi kontrol edilmiştir.

@@ -1,0 +1,6 @@
+===== CRON JOB =====
+# m h dom mon dow command
+*/5 * * * * /home/boisakhi/kulup-sunucu/duyuru.sh
+
+===== CRON STATUS =====
+active

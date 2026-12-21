@@ -1,0 +1,15 @@
+===== NGINX STATUS =====
+active
+
+===== NGINX CONFIGURATION =====
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+
+===== LISTENING PORT =====
+8559
+
+===== WEBSITE TEST =====
+HTTP/1.1 200 OK
+Server: nginx/1.28.3 (Ubuntu)
+Content-Type: text/html
+Content-Length: 388
