@@ -1,0 +1,5 @@
+===== GROUP =====
+kulup:x:1001:boisakhi
+
+===== DIRECTORY PERMISSIONS =====
+drwxrwxr-x 2 boisakhi kulup 4096 Dec 21 02:25 /srv/kulup

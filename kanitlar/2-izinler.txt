@@ -1,6 +1,0 @@
-===== GROUP =====
-kulup:x:1001:boisakhi
-===== USER GROUPS =====
-boisakhi : boisakhi adm dialout cdrom floppy sudo audio dip video plugdev users netdev kulup
-===== DIRECTORY PERMISSIONS =====
-drwxrwsr-x 2 root kulup 4096 Dec 21 02:23 /srv/kulup
