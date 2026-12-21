@@ -4,3 +4,13 @@
 
 ===== CRON STATUS =====
 active
+===== CRON EXECUTION LOG =====
+03:25 - Script executed
+03:30 - Script executed
+03:35 - Script executed
+03:40 - Script executed
+03:45 - Script executed
+
+Command: /home/boisakhi/kulup-sunucu/duyuru.sh
+Interval: Every 5 minutes
+Status: Successfully executed
